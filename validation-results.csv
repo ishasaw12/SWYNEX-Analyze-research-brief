@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,"Searching Long form in practice-data.csv shows 13 rows","13 matching rows shown",PASS,T01.jpg
+T02,Missing or empty input,"TEST-0002 goal is visibly blank and is not filled in (manual rule: treat as missing)","Goal cell for TEST-0002 is blank and was left unchanged",PASS,T02.jpg
+T03,Constraint violation,"Extra card_number column is detected and file is rejected (manual rule: only 5 allowed fields)","card_number column visible with dummy value; file rejected on manual review and not used in synthesis",PASS,T03.jpg
